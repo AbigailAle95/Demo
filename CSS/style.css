@@ -1,0 +1,15 @@
+h1{
+    font-size: large;
+    color: rgb(17, 0, 255);
+}
+table{
+    border: 1px solid #000000; /*Es para poner un cuadro en la tabla y el grosor de la linea*/
+    border-collapse: collapse;/*Eso hace que sea una sola tabla y no se hagan cuadros individuales*/
+    width: 100%;/*Hace que se*/
+}
+
+th,td{
+    border: 1px solid #000000;
+    padding: 4px; /*Es para dejar espacio entre las letras y la tabla*/
+    text-align: left;/*Esto es para mover las letras a la derecha, izquierda o el centro */
+}
